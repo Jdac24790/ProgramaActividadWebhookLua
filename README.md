@@ -9,4 +9,4 @@ en el webhook ponen nomas el link del webhook que deseen (este mostrara la lista
 
 
 
-asi que usenlo con ganas y asi. Como vivimos en un mundo donde terminator esta al alcance de cualquier salame, pueden pedirle a chatgpt que les explique de mejor manera el funcionamiento si no entendieron. De ahi deberia de ser sencillo utilizarlo :Thumbsup: 😄
+asi que usenlo con ganas y asi. Como vivimos en un mundo donde terminator esta al alcance de cualquier salame, pueden pedirle a chatgpt que les explique de mejor manera el funcionamiento si no entendieron. De ahi deberia de ser sencillo utilizarlo 👍 😄
